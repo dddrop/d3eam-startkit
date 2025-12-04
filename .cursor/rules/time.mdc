@@ -1,0 +1,15 @@
+---
+alwaysApply: true
+---
+
+# Time
+
+## Document Timestamps
+
+If time is involved, please use MCP's `get_current_time` to get the time for `Asia/Tokyo`.
+
+The time format for meta information in documents is usually: `yyyy-MM-dd HH:mm` format.
+
+## Content Description
+
+When a request does not specify the need for time estimation, please do not provide time estimates, as time estimation has become less important when using AI.
