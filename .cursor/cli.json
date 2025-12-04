@@ -1,0 +1,31 @@
+{
+    "permissions": {
+        "allow": [
+            "Shell(git)",
+            "Shell(npm)",
+            "Shell(yarn)",
+            "Shell(pnpm)",
+            "Shell(node)",
+            "Shell(python)",
+            "Shell(python3)",
+            "Shell(npx)",
+            "Shell(cd)",
+            "Shell(ls)",
+            "Shell(cat)",
+            "Shell(echo)",
+            "Shell(mkdir)",
+            "Shell(touch)",
+            "Shell(cp)",
+            "Shell(mv)",
+            "Shell(find)",
+            "Shell(grep)"
+        ],
+        "deny": [
+            "Shell(rm)",
+            "Shell(rmdir)",
+            "Shell(del)",
+            "Shell(format)",
+            "Shell(sudo)"
+        ]
+    }
+}
