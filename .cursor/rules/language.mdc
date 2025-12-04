@@ -1,0 +1,24 @@
+---
+alwaysApply: true
+---
+
+# Language
+
+## Project Language Conventions
+
+Unless otherwise specified, this project uses **English** as the standard language for all deliverables:
+
+- **Source code comments**: Explanations for functions, classes, and complex logic
+- **Git commit messages**: Commit summaries and detailed descriptions
+- **Documentation**: README, design documents, API specification documents, operations manuals, etc.
+
+### Source Code Naming Rules
+
+**【Important】Variable names, function names, class names, etc. must use English only**
+
+- ❌ **Prohibited**: Using pinyin naming (e.g., `kehu`, `jine`)
+- ✅ **Recommended**: Using English naming (e.g., `client`, `amount`)
+
+### Exceptions
+- English may be used when integrating with external libraries or following international conventions
+- Common technical terms may be used directly in English
