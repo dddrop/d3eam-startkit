@@ -1,0 +1,22 @@
+# oh-my-dockers Project Configuration
+# See https://github.com/your-repo/oh-my-dockers for more information
+
+[project]
+# Project name (used for container naming)
+name = "d3eam-startkit"
+
+# Domain for this project
+domain = "d3eam.local"
+
+[network]
+# Docker network name for this project
+name = "d3eam-net"
+
+[caddy]
+# Custom Caddy routes
+# Format: subdomain = "container_name:port"
+# Example:
+#   api = "backend:3000"
+#   app = "frontend:80"
+#   admin = "admin:8080"
+routes = {}
