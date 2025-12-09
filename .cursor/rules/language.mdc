@@ -16,9 +16,6 @@ Unless otherwise specified, this project uses **English** as the standard langua
 
 **【Important】Variable names, function names, class names, etc. must use English only**
 
-- ❌ **Prohibited**: Using pinyin naming (e.g., `kehu`, `jine`)
-- ✅ **Recommended**: Using English naming (e.g., `client`, `amount`)
-
 ### Exceptions
 - English may be used when integrating with external libraries or following international conventions
 - Common technical terms may be used directly in English
